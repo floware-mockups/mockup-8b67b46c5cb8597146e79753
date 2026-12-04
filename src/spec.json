@@ -24,7 +24,7 @@
       "columns": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Periodo",
         "Target",
@@ -35,7 +35,7 @@
         [
           "Ridurre i tempi di risposta",
           "Settore",
-          "Servizi Lumo",
+          "Amministrativo",
           "Neri",
           "2025–2027",
           "Entro 8 giorni",
@@ -45,7 +45,7 @@
         [
           "Pubblicare gli aggiornamenti previsti",
           "Trasparenza",
-          "Segreteria Vela",
+          "Tecnico",
           "Riva",
           "2025–2027",
           "12 aggiornamenti",
@@ -55,7 +55,7 @@
         [
           "Completare il piano formativo",
           "Formazione",
-          "Personale Nubi",
+          "Finanziario",
           "Seri",
           "2025–2027",
           "90% del piano",
@@ -65,7 +65,7 @@
         [
           "Rispettare i tempi di pagamento",
           "Pagamenti",
-          "Finanze Lumo",
+          "Polizia Locale",
           "Dori",
           "2025–2027",
           "Entro 30 giorni",
@@ -75,7 +75,7 @@
         [
           "Aggiornare la mappa dei servizi",
           "Settore",
-          "Servizi Vela",
+          "Amministrativo",
           "Tali",
           "2025–2027",
           "4 servizi aggiornati",
@@ -85,7 +85,7 @@
         [
           "Raccogliere i dati di attività",
           "Settore",
-          "Segreteria Nubi",
+          "Tecnico",
           "Meri",
           "2025–2027",
           "3 rilevazioni annue",
@@ -95,7 +95,7 @@
         [
           "Completare i controlli previsti",
           "Prevenzione",
-          "Controlli Lumo",
+          "Finanziario",
           "Veli",
           "2025–2027",
           "100% dei controlli",
@@ -105,7 +105,7 @@
         [
           "Ridurre le richieste incomplete",
           "Settore",
-          "Servizi Nubi",
+          "Polizia Locale",
           "Leri",
           "2025–2027",
           "Meno del 5%",
@@ -116,13 +116,28 @@
       "form": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Periodo",
         "Target",
         "Peso",
         "Stato"
-      ]
+      ],
+      "view": "cards",
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 2,
+            "options": [
+              "Amministrativo",
+              "Tecnico",
+              "Finanziario",
+              "Polizia Locale"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "monitoraggi",
@@ -145,7 +160,7 @@
       "columns": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Data",
         "Avanzamento",
@@ -156,7 +171,7 @@
         [
           "Ridurre i tempi di risposta",
           "Settore",
-          "Servizi Lumo",
+          "Amministrativo",
           "Neri",
           "30/06/2025",
           "42%",
@@ -166,7 +181,7 @@
         [
           "Pubblicare gli aggiornamenti previsti",
           "Trasparenza",
-          "Segreteria Vela",
+          "Tecnico",
           "Riva",
           "30/06/2025",
           "50%",
@@ -176,7 +191,7 @@
         [
           "Completare il piano formativo",
           "Formazione",
-          "Personale Nubi",
+          "Finanziario",
           "Seri",
           "30/06/2025",
           "35%",
@@ -186,7 +201,7 @@
         [
           "Rispettare i tempi di pagamento",
           "Pagamenti",
-          "Finanze Lumo",
+          "Polizia Locale",
           "Dori",
           "30/06/2025",
           "60%",
@@ -196,7 +211,7 @@
         [
           "Aggiornare la mappa dei servizi",
           "Settore",
-          "Servizi Vela",
+          "Amministrativo",
           "Tali",
           "30/06/2025",
           "50%",
@@ -206,7 +221,7 @@
         [
           "Raccogliere i dati di attività",
           "Settore",
-          "Segreteria Nubi",
+          "Tecnico",
           "Meri",
           "30/06/2025",
           "33%",
@@ -216,7 +231,7 @@
         [
           "Completare i controlli previsti",
           "Prevenzione",
-          "Controlli Lumo",
+          "Finanziario",
           "Veli",
           "30/06/2025",
           "50%",
@@ -226,7 +241,7 @@
         [
           "Ridurre le richieste incomplete",
           "Settore",
-          "Servizi Nubi",
+          "Polizia Locale",
           "Leri",
           "30/06/2025",
           "40%",
@@ -237,13 +252,14 @@
       "form": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Data",
         "Avanzamento",
         "Nota",
         "Stato"
-      ]
+      ],
+      "view": "cards"
     },
     {
       "id": "valutazioni",
@@ -266,7 +282,7 @@
       "columns": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Anno",
         "Risultato",
@@ -277,7 +293,7 @@
         [
           "Ridurre i tempi di risposta",
           "Settore",
-          "Servizi Lumo",
+          "Amministrativo",
           "Neri",
           "2025",
           "Da misurare",
@@ -287,7 +303,7 @@
         [
           "Pubblicare gli aggiornamenti previsti",
           "Trasparenza",
-          "Segreteria Vela",
+          "Tecnico",
           "Riva",
           "2025",
           "12 aggiornamenti",
@@ -297,7 +313,7 @@
         [
           "Completare il piano formativo",
           "Formazione",
-          "Personale Nubi",
+          "Finanziario",
           "Seri",
           "2025",
           "Da misurare",
@@ -307,7 +323,7 @@
         [
           "Rispettare i tempi di pagamento",
           "Pagamenti",
-          "Finanze Lumo",
+          "Polizia Locale",
           "Dori",
           "2025",
           "Da misurare",
@@ -317,7 +333,7 @@
         [
           "Aggiornare la mappa dei servizi",
           "Settore",
-          "Servizi Vela",
+          "Amministrativo",
           "Tali",
           "2025",
           "4 servizi aggiornati",
@@ -327,7 +343,7 @@
         [
           "Raccogliere i dati di attività",
           "Settore",
-          "Segreteria Nubi",
+          "Tecnico",
           "Meri",
           "2025",
           "Da misurare",
@@ -337,7 +353,7 @@
         [
           "Completare i controlli previsti",
           "Prevenzione",
-          "Controlli Lumo",
+          "Finanziario",
           "Veli",
           "2025",
           "Da misurare",
@@ -347,7 +363,7 @@
         [
           "Ridurre le richieste incomplete",
           "Settore",
-          "Servizi Nubi",
+          "Polizia Locale",
           "Leri",
           "2025",
           "Da misurare",
@@ -358,18 +374,42 @@
       "form": [
         "Obiettivo",
         "Categoria",
-        "Ufficio",
+        "Settore",
         "Responsabile",
         "Anno",
         "Risultato",
         "Peso",
         "Esito"
-      ]
+      ],
+      "view": "cards",
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 2,
+            "options": [
+              "Amministrativo",
+              "Tecnico",
+              "Finanziario",
+              "Polizia Locale"
+            ]
+          }
+        ]
+      }
     }
   ],
   "layout": "schede",
   "theme": {
     "palette": "bordeaux-oro",
     "fonts": "classico"
-  }
+  },
+  "custom": [
+    {
+      "name": "RipartizionePesiSettori",
+      "title": "Ripartizione dei pesi per settore",
+      "description": "Modifica i totali dei quattro settori e ripartisce i pesi sugli obiettivi, con riepilogo e sincronizzazione delle valutazioni.",
+      "role": "section",
+      "position": "top"
+    }
+  ]
 }
