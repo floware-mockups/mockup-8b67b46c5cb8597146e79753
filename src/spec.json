@@ -1,0 +1,375 @@
+{
+  "title": "Obiettivi e risultati del triennio",
+  "description": "Definisci obiettivi misurabili, collega risorse e priorità e verifica i risultati a metà anno e a fine anno.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "obiettivi",
+      "title": "Obiettivi",
+      "description": "Obiettivi di settore e trasversali collegati alle priorità del programma e del DUP.",
+      "metrics": [
+        {
+          "label": "Obiettivi attivi",
+          "value": "12"
+        },
+        {
+          "label": "Da verificare",
+          "value": "4"
+        },
+        {
+          "label": "Monitoraggi in arrivo",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Periodo",
+        "Target",
+        "Peso",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ridurre i tempi di risposta",
+          "Settore",
+          "Servizi Lumo",
+          "Neri",
+          "2025–2027",
+          "Entro 8 giorni",
+          "15%",
+          "Da definire"
+        ],
+        [
+          "Pubblicare gli aggiornamenti previsti",
+          "Trasparenza",
+          "Segreteria Vela",
+          "Riva",
+          "2025–2027",
+          "12 aggiornamenti",
+          "10%",
+          "Attivo"
+        ],
+        [
+          "Completare il piano formativo",
+          "Formazione",
+          "Personale Nubi",
+          "Seri",
+          "2025–2027",
+          "90% del piano",
+          "10%",
+          "Attivo"
+        ],
+        [
+          "Rispettare i tempi di pagamento",
+          "Pagamenti",
+          "Finanze Lumo",
+          "Dori",
+          "2025–2027",
+          "Entro 30 giorni",
+          "10%",
+          "Da definire"
+        ],
+        [
+          "Aggiornare la mappa dei servizi",
+          "Settore",
+          "Servizi Vela",
+          "Tali",
+          "2025–2027",
+          "4 servizi aggiornati",
+          "10%",
+          "In verifica"
+        ],
+        [
+          "Raccogliere i dati di attività",
+          "Settore",
+          "Segreteria Nubi",
+          "Meri",
+          "2025–2027",
+          "3 rilevazioni annue",
+          "10%",
+          "Attivo"
+        ],
+        [
+          "Completare i controlli previsti",
+          "Prevenzione",
+          "Controlli Lumo",
+          "Veli",
+          "2025–2027",
+          "100% dei controlli",
+          "10%",
+          "Da definire"
+        ],
+        [
+          "Ridurre le richieste incomplete",
+          "Settore",
+          "Servizi Nubi",
+          "Leri",
+          "2025–2027",
+          "Meno del 5%",
+          "10%",
+          "Attivo"
+        ]
+      ],
+      "form": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Periodo",
+        "Target",
+        "Peso",
+        "Stato"
+      ]
+    },
+    {
+      "id": "monitoraggi",
+      "title": "Monitoraggi",
+      "description": "Controlla i progressi a metà anno e registra cosa fare per raggiungere il target.",
+      "metrics": [
+        {
+          "label": "Da completare",
+          "value": "3"
+        },
+        {
+          "label": "In linea",
+          "value": "5"
+        },
+        {
+          "label": "Con azioni aperte",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Avanzamento",
+        "Nota",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ridurre i tempi di risposta",
+          "Settore",
+          "Servizi Lumo",
+          "Neri",
+          "30/06/2025",
+          "42%",
+          "Servono dati aggiornati",
+          "Da fare"
+        ],
+        [
+          "Pubblicare gli aggiornamenti previsti",
+          "Trasparenza",
+          "Segreteria Vela",
+          "Riva",
+          "30/06/2025",
+          "50%",
+          "6 aggiornamenti pubblicati",
+          "In linea"
+        ],
+        [
+          "Completare il piano formativo",
+          "Formazione",
+          "Personale Nubi",
+          "Seri",
+          "30/06/2025",
+          "35%",
+          "Da fissare due incontri",
+          "Da fare"
+        ],
+        [
+          "Rispettare i tempi di pagamento",
+          "Pagamenti",
+          "Finanze Lumo",
+          "Dori",
+          "30/06/2025",
+          "60%",
+          "Tempi sotto controllo",
+          "In linea"
+        ],
+        [
+          "Aggiornare la mappa dei servizi",
+          "Settore",
+          "Servizi Vela",
+          "Tali",
+          "30/06/2025",
+          "50%",
+          "Due servizi aggiornati",
+          "In linea"
+        ],
+        [
+          "Raccogliere i dati di attività",
+          "Settore",
+          "Segreteria Nubi",
+          "Meri",
+          "30/06/2025",
+          "33%",
+          "Prima rilevazione avviata",
+          "Da fare"
+        ],
+        [
+          "Completare i controlli previsti",
+          "Prevenzione",
+          "Controlli Lumo",
+          "Veli",
+          "30/06/2025",
+          "50%",
+          "Controlli registrati",
+          "In linea"
+        ],
+        [
+          "Ridurre le richieste incomplete",
+          "Settore",
+          "Servizi Nubi",
+          "Leri",
+          "30/06/2025",
+          "40%",
+          "Rivedere le istruzioni",
+          "Azione aperta"
+        ]
+      ],
+      "form": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Avanzamento",
+        "Nota",
+        "Stato"
+      ]
+    },
+    {
+      "id": "valutazioni",
+      "title": "Valutazioni",
+      "description": "Registra il risultato annuale e verifica il peso assegnato a ciascun obiettivo.",
+      "metrics": [
+        {
+          "label": "Valutazioni previste",
+          "value": "8"
+        },
+        {
+          "label": "Da completare",
+          "value": "6"
+        },
+        {
+          "label": "Risultati raggiunti",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Anno",
+        "Risultato",
+        "Peso",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Ridurre i tempi di risposta",
+          "Settore",
+          "Servizi Lumo",
+          "Neri",
+          "2025",
+          "Da misurare",
+          "15%",
+          "Da valutare"
+        ],
+        [
+          "Pubblicare gli aggiornamenti previsti",
+          "Trasparenza",
+          "Segreteria Vela",
+          "Riva",
+          "2025",
+          "12 aggiornamenti",
+          "10%",
+          "Raggiunto"
+        ],
+        [
+          "Completare il piano formativo",
+          "Formazione",
+          "Personale Nubi",
+          "Seri",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Rispettare i tempi di pagamento",
+          "Pagamenti",
+          "Finanze Lumo",
+          "Dori",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Aggiornare la mappa dei servizi",
+          "Settore",
+          "Servizi Vela",
+          "Tali",
+          "2025",
+          "4 servizi aggiornati",
+          "10%",
+          "Raggiunto"
+        ],
+        [
+          "Raccogliere i dati di attività",
+          "Settore",
+          "Segreteria Nubi",
+          "Meri",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Completare i controlli previsti",
+          "Prevenzione",
+          "Controlli Lumo",
+          "Veli",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Ridurre le richieste incomplete",
+          "Settore",
+          "Servizi Nubi",
+          "Leri",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Obiettivo",
+        "Categoria",
+        "Ufficio",
+        "Responsabile",
+        "Anno",
+        "Risultato",
+        "Peso",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "schede",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
