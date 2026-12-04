@@ -111,6 +111,86 @@
           "Meno del 5%",
           "10%",
           "Attivo"
+        ],
+        [
+          "Digitalizzare le richieste interne",
+          "Settore",
+          "Amministrativo",
+          "Neri",
+          "2025–2027",
+          "80% delle richieste",
+          "10%",
+          "Attivo"
+        ],
+        [
+          "Completare gli interventi programmati",
+          "Settore",
+          "Tecnico",
+          "Riva",
+          "2025–2027",
+          "90% degli interventi",
+          "10%",
+          "Da definire"
+        ],
+        [
+          "Aggiornare il controllo delle spese",
+          "Settore",
+          "Finanziario",
+          "Seri",
+          "2025–2027",
+          "Verifica trimestrale",
+          "10%",
+          "Attivo"
+        ],
+        [
+          "Rendere più efficienti i servizi sul territorio",
+          "Settore",
+          "Polizia Locale",
+          "Dori",
+          "2025–2027",
+          "Riduzione del 10% dei tempi",
+          "10%",
+          "In verifica"
+        ],
+        [
+          "Verificare le manutenzioni",
+          "Settore",
+          "Tecnico",
+          "Unità dimostrativa",
+          "2025–2027",
+          "4 verifiche annue",
+          "0%",
+          "Da definire"
+        ],
+        [
+          "Aggiornare le previsioni di bilancio",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "2025–2027",
+          "4 aggiornamenti annui",
+          "0%",
+          "Da definire"
+        ],
+        [
+          "Verificare gli scostamenti di spesa",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "2025–2027",
+          "4 analisi annue",
+          "0%",
+          "Da definire"
+        ],
+        [
+          "Programmare i controlli territoriali",
+          "Settore",
+          "Polizia Locale",
+          "Unità dimostrativa",
+          "2025–2027",
+          "12 programmi mensili",
+          "0%",
+          "Da definire"
         ]
       ],
       "form": [
@@ -247,6 +327,86 @@
           "40%",
           "Rivedere le istruzioni",
           "Azione aperta"
+        ],
+        [
+          "Digitalizzare le richieste interne",
+          "Settore",
+          "Amministrativo",
+          "Neri",
+          "30/06/2025",
+          "45%",
+          "Avviata la ricognizione dei flussi",
+          "In linea"
+        ],
+        [
+          "Completare gli interventi programmati",
+          "Settore",
+          "Tecnico",
+          "Riva",
+          "30/06/2025",
+          "40%",
+          "Interventi prioritari pianificati",
+          "Da fare"
+        ],
+        [
+          "Aggiornare il controllo delle spese",
+          "Settore",
+          "Finanziario",
+          "Seri",
+          "30/06/2025",
+          "50%",
+          "Prima verifica trimestrale registrata",
+          "In linea"
+        ],
+        [
+          "Rendere più efficienti i servizi sul territorio",
+          "Settore",
+          "Polizia Locale",
+          "Dori",
+          "30/06/2025",
+          "35%",
+          "Rilevati i tempi iniziali",
+          "Da fare"
+        ],
+        [
+          "Verificare le manutenzioni",
+          "Settore",
+          "Tecnico",
+          "Unità dimostrativa",
+          "30/06/2025",
+          "0%",
+          "Fasi da avviare",
+          "Da fare"
+        ],
+        [
+          "Aggiornare le previsioni di bilancio",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "30/06/2025",
+          "0%",
+          "Fasi da avviare",
+          "Da fare"
+        ],
+        [
+          "Verificare gli scostamenti di spesa",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "30/06/2025",
+          "0%",
+          "Fasi da avviare",
+          "Da fare"
+        ],
+        [
+          "Programmare i controlli territoriali",
+          "Settore",
+          "Polizia Locale",
+          "Unità dimostrativa",
+          "30/06/2025",
+          "0%",
+          "Fasi da avviare",
+          "Da fare"
         ]
       ],
       "form": [
@@ -369,6 +529,86 @@
           "Da misurare",
           "10%",
           "Da valutare"
+        ],
+        [
+          "Digitalizzare le richieste interne",
+          "Settore",
+          "Amministrativo",
+          "Neri",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Completare gli interventi programmati",
+          "Settore",
+          "Tecnico",
+          "Riva",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Aggiornare il controllo delle spese",
+          "Settore",
+          "Finanziario",
+          "Seri",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Rendere più efficienti i servizi sul territorio",
+          "Settore",
+          "Polizia Locale",
+          "Dori",
+          "2025",
+          "Da misurare",
+          "10%",
+          "Da valutare"
+        ],
+        [
+          "Verificare le manutenzioni",
+          "Settore",
+          "Tecnico",
+          "Unità dimostrativa",
+          "2025",
+          "Da misurare",
+          "0%",
+          "Da valutare"
+        ],
+        [
+          "Aggiornare le previsioni di bilancio",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "2025",
+          "Da misurare",
+          "0%",
+          "Da valutare"
+        ],
+        [
+          "Verificare gli scostamenti di spesa",
+          "Settore",
+          "Finanziario",
+          "Unità dimostrativa",
+          "2025",
+          "Da misurare",
+          "0%",
+          "Da valutare"
+        ],
+        [
+          "Programmare i controlli territoriali",
+          "Settore",
+          "Polizia Locale",
+          "Unità dimostrativa",
+          "2025",
+          "Da misurare",
+          "0%",
+          "Da valutare"
         ]
       ],
       "form": [
@@ -396,6 +636,166 @@
           }
         ]
       }
+    },
+    {
+      "id": "fasi",
+      "title": "Fasi degli obiettivi",
+      "description": "Una riga per fase e anno. Il sottopunteggio misura il completamento della fase; il peso indica il suo contributo relativo, distinto dal peso dell’obiettivo. Collegamento tramite Obiettivo e Settore.",
+      "metrics": [],
+      "columns": [
+        "Obiettivo",
+        "Settore",
+        "Fase",
+        "Anno",
+        "Sottopunteggio (%)",
+        "Peso fase"
+      ],
+      "rows": [
+        [
+          "Ridurre i tempi di risposta",
+          "Amministrativo",
+          "Analisi iniziale",
+          "2025",
+          "100",
+          "20"
+        ],
+        [
+          "Ridurre i tempi di risposta",
+          "Amministrativo",
+          "Attuazione",
+          "2025",
+          "27.5",
+          "80"
+        ],
+        [
+          "Pubblicare gli aggiornamenti previsti",
+          "Tecnico",
+          "Realizzazione",
+          "2025",
+          "50",
+          "100"
+        ],
+        [
+          "Completare il piano formativo",
+          "Finanziario",
+          "Realizzazione",
+          "2025",
+          "35",
+          "100"
+        ],
+        [
+          "Rispettare i tempi di pagamento",
+          "Polizia Locale",
+          "Realizzazione",
+          "2025",
+          "60",
+          "100"
+        ],
+        [
+          "Aggiornare la mappa dei servizi",
+          "Amministrativo",
+          "Realizzazione",
+          "2025",
+          "50",
+          "100"
+        ],
+        [
+          "Raccogliere i dati di attività",
+          "Tecnico",
+          "Realizzazione",
+          "2025",
+          "33",
+          "100"
+        ],
+        [
+          "Completare i controlli previsti",
+          "Finanziario",
+          "Realizzazione",
+          "2025",
+          "50",
+          "100"
+        ],
+        [
+          "Ridurre le richieste incomplete",
+          "Polizia Locale",
+          "Realizzazione",
+          "2025",
+          "40",
+          "100"
+        ],
+        [
+          "Digitalizzare le richieste interne",
+          "Amministrativo",
+          "Realizzazione",
+          "2025",
+          "45",
+          "100"
+        ],
+        [
+          "Completare gli interventi programmati",
+          "Tecnico",
+          "Realizzazione",
+          "2025",
+          "40",
+          "100"
+        ],
+        [
+          "Aggiornare il controllo delle spese",
+          "Finanziario",
+          "Realizzazione",
+          "2025",
+          "50",
+          "100"
+        ],
+        [
+          "Rendere più efficienti i servizi sul territorio",
+          "Polizia Locale",
+          "Realizzazione",
+          "2025",
+          "35",
+          "100"
+        ],
+        [
+          "Verificare le manutenzioni",
+          "Tecnico",
+          "Realizzazione",
+          "2025",
+          "0",
+          "100"
+        ],
+        [
+          "Aggiornare le previsioni di bilancio",
+          "Finanziario",
+          "Realizzazione",
+          "2025",
+          "0",
+          "100"
+        ],
+        [
+          "Verificare gli scostamenti di spesa",
+          "Finanziario",
+          "Realizzazione",
+          "2025",
+          "0",
+          "100"
+        ],
+        [
+          "Programmare i controlli territoriali",
+          "Polizia Locale",
+          "Realizzazione",
+          "2025",
+          "0",
+          "100"
+        ]
+      ],
+      "form": [
+        "Obiettivo",
+        "Settore",
+        "Fase",
+        "Anno",
+        "Sottopunteggio (%)",
+        "Peso fase"
+      ]
     }
   ],
   "layout": "schede",
@@ -410,6 +810,23 @@
       "description": "Modifica i totali dei quattro settori e ripartisce i pesi sugli obiettivi, con riepilogo e sincronizzazione delle valutazioni.",
       "role": "section",
       "position": "top"
+    },
+    {
+      "name": "RiepilogoFasiObiettivi",
+      "title": "Copertura dei settori e avanzamento per fasi",
+      "description": "Verifica il minimo di obiettivi di settore, calcola la media ponderata delle fasi e rende disponibili i sottopunteggi nelle tre pagine.",
+      "role": "section",
+      "position": "top"
+    },
+    {
+      "name": "ControlloRimozioneObiettivi",
+      "title": "Controllo minimo per settore",
+      "description": "Blocca la rimozione se lascerebbe meno di tre obiettivi distinti di categoria Settore.",
+      "role": "confirm",
+      "pageId": "obiettivi",
+      "events": [
+        "remove"
+      ]
     }
   ]
 }
